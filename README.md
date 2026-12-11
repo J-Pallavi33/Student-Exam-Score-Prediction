@@ -2,7 +2,9 @@
 
 ## Project Description
 This project predicts a student's exam score based on the number of study hours using Machine Learning.
+## Project Screenshot
 
+![Student Score Prediction Website](project_screenshot.png)
 ## Technologies Used
 - Python
 - Pandas
